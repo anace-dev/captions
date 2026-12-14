@@ -1,0 +1,39 @@
+{
+  "name": "captions-anace",
+  "version": "2.0.0",
+  "description": "Transcrição sem bot para Google Meet e Microsoft Teams, com resumo por IA (BYOK)",
+  "homepage": "https://github.com/anace-dev/captions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anace-dev/captions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anace-dev/captions/issues"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "package:zip": "npm run build && node scripts/zip.mjs",
+    "store:shots": "node scripts/store-shots.mjs",
+    "icons": "node scripts/icons.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "idb": "^8.0.3",
+    "preact": "^10.27.2"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.2.0",
+    "@preact/preset-vite": "^2.10.2",
+    "@types/chrome": "^0.1.4",
+    "@types/node": "^22.13.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.0"
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Meeting · demo</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #202124; font-family: 'Segoe UI', Roboto, Arial, sans-serif; overflow: hidden; }
+      .call { position: absolute; inset: 16px 16px 88px 16px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; padding-right: 420px; }
+      .tile { background: #3c4043; border-radius: 12px; position: relative; display: grid; place-items: center; }
+      .tile .face { width: 96px; height: 96px; border-radius: 50%; display: grid; place-items: center; font-size: 36px; color: #fff; font-weight: 600; }
+      .tile .name { position: absolute; left: 14px; bottom: 10px; color: #e8eaed; font-size: 14px; }
+      .tile.speaking { outline: 3px solid #8ab4f8; }
+      .cap { position: absolute; left: 50%; transform: translateX(-50%); bottom: 100px; margin-left: -210px; max-width: 560px; background: rgba(0,0,0,.72); color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 17px; line-height: 1.4; }
+      .cap b { color: #8ab4f8; font-weight: 600; margin-right: 6px; }
+      .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 80px; display: flex; align-items: center; justify-content: center; gap: 12px; }
+      .bar span { width: 44px; height: 44px; border-radius: 50%; background: #3c4043; display: inline-block; }
+      .bar span.red { background: #ea4335; width: 60px; border-radius: 22px; }
+      .bar span.on { background: #8ab4f8; }
+      .clock { position: absolute; left: 24px; bottom: 28px; color: #e8eaed; font-size: 15px; }
+    </style>
+  </head>
+  <body>
+    <div class="call">
+      <div class="tile speaking"><div class="face" style="background:#7b61ff">MC</div><div class="name">Maya Chen</div></div>
+      <div class="tile"><div class="face" style="background:#00897b">DO</div><div class="name">Daniel Ortiz</div></div>
+      <div class="tile"><div class="face" style="background:#e37400">PN</div><div class="name">Priya Nair</div></div>
+      <div class="tile"><div class="face" style="background:#1a73e8">SO</div><div class="name">Sam Okafor</div></div>
+    </div>
+    <div class="cap" id="cap"></div>
+    <div class="bar"><span></span><span></span><span class="on"></span><span></span><span class="red"></span></div>
+    <div class="clock">10:09 · abc-defg-hij</div>
+    <script type="module" src="/store/shots/chrome-stub.ts"></script>
+    <script type="module" src="/store/shots/meeting.tsx"></script>
+  </body>
+</html>

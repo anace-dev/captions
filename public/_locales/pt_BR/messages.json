@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "Captions by anace.dev — Transcrição de reuniões"
+  },
+  "extShortName": {
+    "message": "Captions"
+  },
+  "extDescription": {
+    "message": "Transcreve Google Meet e Microsoft Teams pelas legendas, sem bot na chamada. Resumo, decisões e ações com a sua própria IA."
+  },
+  "actionTitle": {
+    "message": "Captions by anace.dev"
+  }
+}

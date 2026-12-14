@@ -1,0 +1,11 @@
+node_modules/
+_v1_backup/
+dist/
+release/
+*.pem
+*.crx
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store

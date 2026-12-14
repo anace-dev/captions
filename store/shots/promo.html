@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Captions promo</title>
+    <style>
+      @import '/node_modules/@fontsource/ibm-plex-sans/latin-400.css';
+      @import '/node_modules/@fontsource/ibm-plex-sans/latin-600.css';
+      @import '/node_modules/@fontsource/ibm-plex-mono/latin-400.css';
+      @import '/node_modules/@fontsource/ibm-plex-mono/latin-500.css';
+      @import '/node_modules/@fontsource/ibm-plex-mono/latin-600.css';
+      html, body { margin: 0; height: 100%; overflow: hidden; }
+      /* anace dark tokens: canvas #141312, surface #1C1B19, zinc-800 borders, one orange accent */
+      body { font-family: 'IBM Plex Sans', system-ui, sans-serif; color: #ECEAE4; background: #141312; font-feature-settings: 'ss02', 'zero'; }
+      .wrap { height: 100%; display: flex; align-items: center; gap: 6%; padding: 0 7%; box-sizing: border-box; border: 1px solid #2B2A27; }
+      img { display: block; }
+      h1 { margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 600; letter-spacing: -0.02em; }
+      h1 .cur { color: #EC6E34; }
+      h1 small { display: block; font: 400 0.36em/1.5 'IBM Plex Mono', monospace; color: #78746C; letter-spacing: 0; }
+      p { margin: .5em 0 0; color: #A09C93; line-height: 1.4; }
+      .chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px; }
+      .chips span { border: 1px solid #2B2A27; background: #1C1B19; border-radius: 3px; padding: 5px 10px; font: 500 15px/1.2 'IBM Plex Mono', monospace; color: #ECEAE4; }
+      .small img { width: 96px; height: 96px; }
+      .small h1 { font-size: 32px; }
+      .small p { font-size: 15px; }
+      .marquee img { width: 200px; height: 200px; }
+      .marquee h1 { font-size: 64px; }
+      .marquee p { font-size: 26px; max-width: 760px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap" id="w">
+      <img src="/src/assets/icons/icon-128.png" alt="" />
+      <div>
+        <h1>captions<span class="cur">_</span> <small>by anace.dev</small></h1>
+        <p id="tag"></p>
+        <div class="chips" id="chips"></div>
+      </div>
+    </div>
+    <script>
+      const q = new URLSearchParams(location.search);
+      const size = q.get('size') || 'small';
+      const pt = q.get('lang') === 'pt-BR';
+      document.getElementById('w').className = 'wrap ' + size;
+      document.getElementById('tag').textContent = size === 'small'
+        ? (pt ? 'Transcrição de reuniões sem bot na chamada.' : 'Meeting transcripts. No bot in the call.')
+        : (pt ? 'Transcreva Google Meet e Microsoft Teams pelas legendas, com resumo, decisões e ações pela sua IA.'
+              : 'Transcribe Google Meet and Microsoft Teams from captions, with summaries, decisions and action items from your own AI.');
+      if (size !== 'small') for (const c of (pt ? ['Sem bot', 'Sem áudio', 'Dados no seu navegador', 'Google Drive'] : ['No bot', 'No audio recording', 'Data stays in your browser', 'Google Drive sync'])) {
+        const s = document.createElement('span'); s.textContent = c; document.getElementById('chips').append(s);
+      }
+    </script>
+  </body>
+</html>
