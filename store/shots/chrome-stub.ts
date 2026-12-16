@@ -66,7 +66,7 @@ g.chrome = {
       return h ? { ok: true, data: h(msg.payload) } : { ok: true, data: null };
     },
     onMessage: { addListener() {}, removeListener() {} },
-    getManifest: () => ({ version: '2.0.0' }),
+    getManifest: () => ({ version: '2.0.1' }),
     getURL: (p: string) => p,
   },
   storage: {
