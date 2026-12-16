@@ -1,6 +1,6 @@
 ---
 title: captions_ by anace.dev
-description: Transcribe Google Meet and Microsoft Teams from captions, with no bot in the call. Summaries, decisions and action items with your own AI.
+description: AI meeting notes for Google Meet & Teams. Summaries, decisions and action items from OpenAI, Claude, Gemini or Ollama. No bot in the call.
 lang: en
 ---
 
@@ -9,7 +9,7 @@ lang: en
 # captions_
 **by anace.dev**
 
-Transcribe Google Meet and Microsoft Teams from the on-screen captions, with **no bot in the call** and **no audio recording**. When the meeting ends you get the full transcript, plus a summary, decisions and action items from the AI provider you choose.
+**AI meeting notes for Google Meet and Microsoft Teams, by the AI you choose.** When the call ends, you get a summary, the decisions made and the action items, written by OpenAI, Claude, Gemini or a private model on your own computer with Ollama. It works from the on-screen captions, with **no bot in the call** and **no audio recording**.
 
 [**View on GitHub**](https://github.com/anace-dev/captions) · [Download a release](https://github.com/anace-dev/captions/releases) · [Report an issue](https://github.com/anace-dev/captions/issues) · [Português](index.pt-BR.md)
 

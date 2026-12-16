@@ -1,131 +1,143 @@
-captions_ by anace.dev turns the live captions of Google Meet and Microsoft Teams into a clean, searchable transcript, with no bot joining your call and no audio recording.
+Your meetings, summarized by the AI you choose.
 
-Join a meeting in your browser, turn on captions, and Captions quietly writes down who said what and when. When the meeting ends, you have the full transcript plus a summary, decisions and action items written by the AI provider you choose. Everything is stored in your own browser. There is no Captions server and no account to create.
+captions_ turns every Google Meet and Microsoft Teams call into clear AI meeting notes: a summary, the decisions made, and who owes what by when. Plug in OpenAI, Anthropic Claude, Google Gemini, or a private model running on your own computer with Ollama. No bot joins your call, no audio is recorded, and no middleman reads your conversations.
+
+✦ The call ends. Your summary is ready.
+✦ Ask your meeting anything: "What did we decide about the launch date?"
+✦ Your AI key, your model, your data. No subscription, no markup.
 
 Website: https://anace.dev/projects/captions/
 Source code: https://github.com/anace-dev/captions
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-WHY CAPTIONS
+BRING YOUR OWN AI
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-• No bot in the call. Other participants don't see a new attendee, a "recording" banner or anything else. Captions only reads what is already on your screen.
-• No audio is recorded. It works from the captions the meeting platform already shows you, so there is no microphone access and no audio file anywhere.
-• Your data stays with you. Transcripts are saved locally in your browser. They only leave your computer when you ask: to the AI provider you configured, or to your own Google Drive.
-• Bring your own AI. Use OpenAI, Anthropic Claude, Google Gemini, a local Ollama model or any OpenAI-compatible endpoint, with your own API key. You choose the model and the answer language.
-• No account, no subscription, no analytics.
+captions_ doesn't lock you into one AI. Pick the provider and the model that fit your work, your budget and your company's rules:
 
+• OpenAI: GPT models with your OpenAI API key.
+• Anthropic: Claude models with your Anthropic API key.
+• Google Gemini: Gemini models with your Google AI key.
+• Ollama: run an open model on your own machine. The transcript never leaves your computer.
+• Any OpenAI-compatible endpoint: a self-hosted server or a company gateway.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-DURING THE MEETING
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-A small floating panel sits in the corner of the meeting page. Only you can see it.
-
-• Live transcript: every line with the speaker's name and the time it was said, updated as people talk.
-• One-click marks: tag important moments as Action, Decision or Question. They are highlighted in the transcript and listed in the summary later.
-• Participants: see who is speaking and how much of the conversation each person had.
-• Ask the AI: get a summary of the meeting so far, or ask a question about what was said, without leaving the call.
-• Pause and resume the capture at any time, collapse the panel to a small bar, or drag it anywhere on the screen.
-• If captions are turned off, the panel tells you how to turn them on for that platform.
+Requests go straight from your browser to the provider you chose. You pay the provider directly, at their price, and only for what you use. There is no captions_ server in the middle and no subscription. A "Test connection" button checks your setup in one click.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-AFTER THE MEETING: CAPTIONS STUDIO
+WHAT YOUR AI DOES WITH EACH MEETING
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Captions Studio is a full page where all your meetings live.
+• Executive summary: context and goals, what was discussed and concluded, and the next steps, in short, direct sentences.
+• Decisions: every decision made, with the reasoning when it came up.
+• Action items: one per line, as Owner, Action, Deadline. Ready to paste into your task tool.
+• Automatic or on demand: generate everything as soon as the call ends, or only when you click.
+• Chat with the transcript: ask follow-up questions and get answers based only on what was said, with who said it.
+• Your instructions: edit the prompts the AI follows for summaries, decisions, action items and chat, so the output matches your team's format. Restore the defaults at any time.
+• Answer language: the AI can reply in the meeting's own language or in a language you pick.
 
-• Every meeting in one place, grouped by day and searchable by title or summary.
-• Overview with totals: meetings, time transcribed, the last 7 days and action items extracted.
-• Executive summary, decisions and action items, generated automatically when the call ends (optional) or on demand. You can edit the instructions the AI follows.
-• Chat with the transcript: ask "What did we decide about the launch date?" or "What did Daniel commit to?" and get answers based only on what was said.
-• Searchable transcript: find any word, filter by speaker, or show only your Action, Decision and Question marks.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+AI DURING THE CALL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A small panel sits in the corner of the meeting page. Only you can see it.
+
+• Live transcript with each speaker's name and the time they spoke.
+• "Summarize so far": joined late or lost the thread? Get a recap in seconds without interrupting anyone.
+• Ask a question about what was said while the meeting is still running.
+• One-click marks for Action, Decision and Question. Your marks are highlighted in the transcript and help the AI focus on what matters.
+• See who is speaking and how much of the conversation each person had.
+• Pause, collapse or move the panel at any time.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAPTIONS STUDIO: ALL YOUR MEETINGS IN ONE PLACE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Every meeting, grouped by day and searchable by title or summary.
+• Summary, decisions and action items side by side with the full transcript.
+• Filter the transcript by speaker or by your marks, and search any word.
 • Participation breakdown: share of speaking time and word count per person.
-• Rename meetings, merge two parts of the same meeting, or delete what you don't need.
-• Export to Markdown, plain text or JSON, with the summary, decisions, action items, marks and full transcript. Files are organized in dated folders inside your Downloads folder, and you can export automatically when each meeting ends.
+• Overview: meetings, time transcribed, the last 7 days and action items extracted by AI.
+• Rename meetings, merge two parts of the same call, or delete what you don't need.
+• Export to Markdown, plain text or JSON, with the AI summary included, ready for Notion, Obsidian, Confluence or your docs. Exports can run automatically when each meeting ends.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 GOOGLE DRIVE BACKUP (OPTIONAL)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Connect your own Google Drive to keep a copy of every transcript in the cloud.
-
-• Automatic or on-demand upload when a meeting ends.
-• Project folders: files are organized as My Drive / Captions / <Project> / <Date> / meeting.md. You decide the root folder and the list of projects, and you can pick the project each time you upload.
-• Rules for recurring meetings: for example, every meeting whose title contains "[Acme]" goes to the Acme folder and is uploaded automatically, while "1:1" meetings are only uploaded when you choose to. Rules match the title (ignoring case and accents) and can turn automatic upload and local download on or off per meeting type.
-• Moving a meeting to another project moves the file in Drive instead of creating a duplicate.
-• "Upload pending" sends every meeting that is not in Drive yet, or that is in an outdated folder.
-• Limited access: Captions uses the drive.file permission, so it can only see and change the files it created. It cannot read the rest of your Drive.
+• Send each transcript, with its AI summary, to your own Google Drive, automatically or on demand.
+• Project folders: My Drive / Captions / <Project> / <Date> / meeting.md.
+• Rules for recurring meetings: for example, every meeting with "[Acme]" in the title goes to the Acme folder and is uploaded automatically.
+• Moving a meeting to another project moves the file instead of duplicating it.
+• Limited access: captions_ uses the drive.file permission, so it can only see the files it created.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-SUPPORTED PLATFORMS
+NO BOT. NO AUDIO. NO MIDDLEMAN.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-• Google Meet (meet.google.com)
-• Microsoft Teams in the browser: work or school (teams.microsoft.com, teams.cloud.microsoft) and personal (teams.live.com)
+Most AI notetakers send a bot into your call and process your audio on their servers. captions_ works differently:
 
-Captions works with the browser versions of these platforms. It does not capture meetings in the Teams or Meet desktop apps, Zoom or phone calls.
-
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-LANGUAGES
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-• The interface is available in English and Portuguese (Brazil).
-• Transcription works in any language the meeting platform can caption.
-• AI answers can follow the meeting's language, or you can pick a fixed language.
+• It reads the captions Google Meet and Microsoft Teams already show you. Other participants see no new attendee and no recording banner.
+• It never accesses your microphone and never records audio.
+• Transcripts are saved in your own browser. They only leave your computer when you ask: to the AI provider you configured, or to your own Google Drive.
+• No account, no analytics, no tracking.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 WHO IT'S FOR
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-• People with back-to-back meetings who need a reliable record of what was decided, without taking notes.
-• Consultants and agencies with many clients, who want each client's meetings filed in the right Drive folder automatically.
-• Product, engineering and project leads who want decisions and action items out of every sync, review and daily.
-• Recruiters, researchers and customer teams running interviews, where adding a bot to the call is not an option.
-• Privacy-conscious people and companies who don't want meeting content stored on a third-party transcription service.
+• Anyone with back-to-back meetings who wants AI notes without paying for another subscription.
+• Teams that already pay for OpenAI, Claude or Gemini and want to use that access for meetings.
+• Companies that need meeting content to stay on approved providers, or fully local with Ollama.
+• Consultants and agencies who want each client's meetings summarized and filed in the right Drive folder.
+• Product, engineering and project leads who need decisions and action items out of every sync, review and daily.
+• Recruiters, researchers and customer teams running interviews, where a bot in the call is not an option.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-HOW TO START
+GET STARTED IN 2 MINUTES
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-1. Install Captions and pin it to the toolbar.
-2. Join a Google Meet or Microsoft Teams meeting in Chrome and turn on captions (CC).
-3. The Captions panel appears and starts writing the transcript. Mark key moments if you want.
-4. When the meeting ends, open Captions Studio from the toolbar button to see the transcript, summary, decisions and action items.
-5. Optional: in Settings, add your AI provider key to get summaries, and connect Google Drive for backups.
+1. Install captions_ and pin it to the toolbar.
+2. Open Settings, pick your AI provider and paste your API key (or point it to Ollama).
+3. Join a Google Meet or Microsoft Teams meeting in your browser and turn on captions (CC).
+4. When the call ends, open Captions Studio: your summary, decisions and action items are waiting.
 
-Tip: Captions writes down what the captions show. For the best results, make sure participants' names appear in the captions and that the meeting language is set correctly in Meet or Teams.
-
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-PRIVACY AND DATA
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-• No Captions server: the extension has no backend, no user accounts and no analytics or tracking.
-• Local storage: transcripts are kept in your browser's storage (IndexedDB). Uninstalling the extension deletes them.
-• AI requests go directly from your browser to the provider you chose, using your own key. Captions only sends a meeting's transcript when you ask for a summary or chat about it, or when you turn on automatic summaries.
-• Google Drive uploads go directly to your own account, and only if you connect it.
-• Your AI keys and the Drive sign-in are saved in your local browser profile. Use Captions on a computer and browser profile you trust.
-• Remember to follow your organization's rules and local laws about recording or transcribing conversations, and let participants know when appropriate.
+Tip: the AI works from what the captions show. Set the meeting language correctly in Meet or Teams for the best results.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-PERMISSIONS, EXPLAINED
+SUPPORTED PLATFORMS AND LANGUAGES
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-• Read and change data on meet.google.com and teams.microsoft.com (and other Teams addresses): to read the captions and show the transcript panel on the meeting page.
+• Google Meet (meet.google.com).
+• Microsoft Teams in the browser: work or school (teams.microsoft.com, teams.cloud.microsoft) and personal (teams.live.com).
+• Works in the browser versions of these platforms, not in the desktop apps, Zoom or phone calls.
+• Interface in English and Portuguese (Brazil). Transcription works in any language the platform can caption.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PRIVACY AND PERMISSIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• No captions_ server: no accounts, no analytics, no tracking.
+• Transcripts are stored in your browser (IndexedDB). Uninstalling the extension deletes them.
+• A transcript is sent to your AI provider only when you ask for a summary or chat about it, or when you turn on automatic summaries. With Ollama, it stays on your computer.
+• Your AI keys and Drive sign-in are saved in your local browser profile. Use captions_ on a computer and profile you trust.
+• Follow your organization's rules and local laws about transcribing conversations, and let participants know when appropriate.
+
+Why each permission is needed:
+• Access to Meet and Teams pages: to read the captions and show the transcript panel. It runs on no other site.
 • Storage: to save your settings and transcripts in your browser.
 • Downloads: to save the files you export.
-• Identity: to sign in to Google, only if you connect Google Drive.
-• Access to www.googleapis.com: to upload files to your Drive.
-• Optional access to other websites: requested only when you set up a custom AI server, such as a local Ollama or an OpenAI-compatible endpoint.
+• Identity and www.googleapis.com: to sign in to Google and upload to your Drive, only if you connect it.
+• Optional access to other sites: requested only when you set up a custom AI server, such as Ollama or an OpenAI-compatible endpoint.
 
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -139,4 +151,4 @@ LINKS AND SUPPORT
 • More tools by anace.dev: https://anace.dev
 
 
-Captions is an independent project by anace.dev and is not affiliated with, endorsed by or sponsored by Google or Microsoft. Google Meet and Google Drive are trademarks of Google LLC. Microsoft Teams is a trademark of Microsoft Corporation.
+captions_ is an independent project by anace.dev and is not affiliated with, endorsed by or sponsored by Google, Microsoft, OpenAI, Anthropic or Ollama. Product names are trademarks of their respective owners.

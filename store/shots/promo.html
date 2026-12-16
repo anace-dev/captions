@@ -43,10 +43,10 @@
       const pt = q.get('lang') === 'pt-BR';
       document.getElementById('w').className = 'wrap ' + size;
       document.getElementById('tag').textContent = size === 'small'
-        ? (pt ? 'Transcrição de reuniões sem bot na chamada.' : 'Meeting transcripts. No bot in the call.')
-        : (pt ? 'Transcreva Google Meet e Microsoft Teams pelas legendas, com resumo, decisões e ações pela sua IA.'
-              : 'Transcribe Google Meet and Microsoft Teams from captions, with summaries, decisions and action items from your own AI.');
-      if (size !== 'small') for (const c of (pt ? ['Sem bot', 'Sem áudio', 'Dados no seu navegador', 'Google Drive'] : ['No bot', 'No audio recording', 'Data stays in your browser', 'Google Drive sync'])) {
+        ? (pt ? 'Notas de reunião com a sua IA. Sem bot.' : 'AI meeting notes. Your AI. No bot.')
+        : (pt ? 'Resumo, decisões e ações de cada reunião do Meet e do Teams, pela IA que você escolher.'
+              : 'Summaries, decisions and action items from every Meet and Teams call, by the AI you choose.');
+      if (size !== 'small') for (const c of (pt ? ['OpenAI', 'Claude', 'Gemini', 'Ollama', 'Sem bot'] : ['OpenAI', 'Claude', 'Gemini', 'Ollama', 'No bot'])) {
         const s = document.createElement('span'); s.textContent = c; document.getElementById('chips').append(s);
       }
     </script>

@@ -1,6 +1,6 @@
 ---
 title: captions_ by anace.dev
-description: Transcreva Google Meet e Microsoft Teams pelas legendas, sem bot na chamada. Resumo, decisões e ações com a sua própria IA.
+description: Notas de reunião com IA para Google Meet e Teams. Resumo, decisões e ações com OpenAI, Claude, Gemini ou Ollama. Sem bot na chamada.
 lang: pt-BR
 ---
 
@@ -9,7 +9,7 @@ lang: pt-BR
 # captions_
 **by anace.dev**
 
-Transcreva Google Meet e Microsoft Teams pelas legendas da tela, **sem bot na chamada** e **sem gravar áudio**. Quando a reunião termina, você tem a transcrição completa, mais resumo, decisões e ações geradas pela IA que você escolher.
+**Notas de reunião com IA para Google Meet e Microsoft Teams, pela IA que você escolher.** Quando a chamada termina, você tem o resumo, as decisões e as ações, escritos pela OpenAI, Claude, Gemini ou por um modelo privado no seu computador com o Ollama. Funciona pelas legendas da tela, **sem bot na chamada** e **sem gravar áudio**.
 
 [**Ver no GitHub**](https://github.com/anace-dev/captions) · [Baixar uma versão](https://github.com/anace-dev/captions/releases) · [Reportar um problema](https://github.com/anace-dev/captions/issues) · [English](index.md)
 

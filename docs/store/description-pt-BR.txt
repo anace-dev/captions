@@ -1,0 +1,154 @@
+Suas reuniões, resumidas pela IA que você escolher.
+
+O captions_ transforma cada chamada do Google Meet e do Microsoft Teams em notas de reunião claras, feitas por IA: um resumo, as decisões tomadas e quem ficou de fazer o quê, até quando. Conecte OpenAI, Anthropic Claude, Google Gemini ou um modelo privado rodando no seu próprio computador com o Ollama. Nenhum bot entra na chamada, nenhum áudio é gravado e nenhum intermediário lê as suas conversas.
+
+✦ A chamada termina. O resumo já está pronto.
+✦ Pergunte qualquer coisa à sua reunião: "O que decidimos sobre a data de lançamento?"
+✦ Sua chave de IA, seu modelo, seus dados. Sem assinatura, sem taxa extra.
+
+Site: https://anace.dev/projects/captions/
+Código-fonte: https://github.com/anace-dev/captions
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+USE A SUA PRÓPRIA IA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+O captions_ não prende você a uma IA. Escolha o provedor e o modelo que combinam com o seu trabalho, o seu orçamento e as regras da sua empresa:
+
+• OpenAI: modelos GPT com a sua chave de API da OpenAI.
+• Anthropic: modelos Claude com a sua chave de API da Anthropic.
+• Google Gemini: modelos Gemini com a sua chave do Google AI.
+• Ollama: rode um modelo aberto na sua máquina. A transcrição nunca sai do seu computador.
+• Qualquer endpoint compatível com OpenAI: um servidor próprio ou o gateway da sua empresa.
+
+As requisições vão direto do seu navegador para o provedor escolhido. Você paga o provedor diretamente, pelo preço dele, e só pelo que usar. Não há servidor do captions_ no meio nem assinatura. O botão "Testar conexão" confere a configuração com um clique.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+O QUE A SUA IA FAZ COM CADA REUNIÃO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Resumo executivo: contexto e objetivos, o que foi discutido e concluído, e os próximos passos, em frases curtas e diretas.
+• Decisões: cada decisão tomada, com a justificativa quando ela apareceu na conversa.
+• Ações: uma por linha, no formato Responsável, Ação, Prazo. Prontas para colar na sua ferramenta de tarefas.
+• Automático ou quando você quiser: gere tudo assim que a chamada terminar, ou só quando clicar.
+• Converse com a transcrição: faça perguntas e receba respostas baseadas apenas no que foi dito, com quem disse.
+• Suas instruções: edite os prompts que a IA segue para resumo, decisões, ações e chat, e deixe o resultado no formato do seu time. Restaure o padrão quando quiser.
+• Idioma da resposta: a IA pode responder no idioma da reunião ou em um idioma que você escolher.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IA DURANTE A CHAMADA
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Um painel pequeno fica no canto da página da reunião. Só você vê.
+
+• Transcrição ao vivo, com o nome de quem falou e o horário.
+• "Resumir até agora": chegou atrasado ou perdeu o fio? Receba um resumo em segundos, sem interromper ninguém.
+• Faça perguntas sobre o que foi dito com a reunião ainda acontecendo.
+• Marcações com um clique para Ação, Decisão e Pergunta. Elas ficam destacadas na transcrição e ajudam a IA a focar no que importa.
+• Veja quem está falando e quanto cada pessoa participou da conversa.
+• Pause, recolha ou mova o painel quando quiser.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CAPTIONS STUDIO: TODAS AS REUNIÕES EM UM SÓ LUGAR
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Todas as reuniões, agrupadas por dia e pesquisáveis pelo título ou pelo resumo.
+• Resumo, decisões e ações lado a lado com a transcrição completa.
+• Filtre a transcrição por participante ou pelas suas marcações, e busque qualquer palavra.
+• Participação: porcentagem do tempo de fala e número de palavras de cada pessoa.
+• Visão geral: reuniões, tempo transcrito, últimos 7 dias e ações extraídas pela IA.
+• Renomeie reuniões, junte duas partes da mesma chamada ou apague o que não precisar.
+• Exporte em Markdown, texto ou JSON, com o resumo da IA incluído, pronto para Notion, Obsidian, Confluence ou os seus documentos. A exportação pode ser automática ao fim de cada reunião.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BACKUP NO GOOGLE DRIVE (OPCIONAL)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Envie cada transcrição, com o resumo da IA, para o seu próprio Google Drive, automaticamente ou quando quiser.
+• Pastas de projeto: Meu Drive / Captions / <Projeto> / <Data> / reuniao.md.
+• Regras para reuniões recorrentes: por exemplo, toda reunião com "[Acme]" no título vai para a pasta Acme e sobe automaticamente.
+• Mudar uma reunião de projeto move o arquivo, em vez de criar uma cópia.
+• Acesso limitado: o captions_ usa a permissão drive.file, então só enxerga os arquivos que ele mesmo criou.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SEM BOT. SEM ÁUDIO. SEM INTERMEDIÁRIO.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A maioria dos anotadores com IA coloca um bot na sua chamada e processa o áudio nos servidores deles. O captions_ funciona de outro jeito:
+
+• Ele lê as legendas que o Google Meet e o Microsoft Teams já mostram para você. Os outros participantes não veem nenhum convidado novo nem aviso de gravação.
+• Nunca acessa o seu microfone e nunca grava áudio.
+• As transcrições ficam salvas no seu navegador. Só saem do seu computador quando você pede: para o provedor de IA configurado ou para o seu Google Drive.
+• Sem conta, sem métricas, sem rastreamento.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PARA QUEM É
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Quem passa o dia em reuniões e quer notas feitas por IA sem pagar mais uma assinatura.
+• Times que já pagam OpenAI, Claude ou Gemini e querem usar esse acesso nas reuniões.
+• Empresas que precisam manter o conteúdo das reuniões em provedores aprovados, ou totalmente local com o Ollama.
+• Consultorias e agências que querem as reuniões de cada cliente resumidas e guardadas na pasta certa do Drive.
+• Líderes de produto, engenharia e projetos que precisam das decisões e ações de cada sync, revisão e daily.
+• Recrutadores, pesquisadores e times de atendimento que fazem entrevistas, onde um bot na chamada não é opção.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+COMECE EM 2 MINUTOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Instale o captions_ e fixe-o na barra de ferramentas.
+2. Abra as Configurações, escolha o provedor de IA e cole a sua chave de API (ou aponte para o Ollama).
+3. Entre numa reunião do Google Meet ou do Microsoft Teams pelo navegador e ative as legendas (CC).
+4. Quando a chamada terminar, abra o Captions Studio: resumo, decisões e ações estarão esperando por você.
+
+Dica: a IA trabalha com o que as legendas mostram. Configure corretamente o idioma da reunião no Meet ou no Teams para ter os melhores resultados.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PLATAFORMAS E IDIOMAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Google Meet (meet.google.com).
+• Microsoft Teams no navegador: trabalho ou escola (teams.microsoft.com, teams.cloud.microsoft) e pessoal (teams.live.com).
+• Funciona nas versões de navegador dessas plataformas, não nos aplicativos de desktop, no Zoom ou em ligações telefônicas.
+• Interface em inglês e português (Brasil). A transcrição funciona em qualquer idioma que a plataforma legende.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PRIVACIDADE E PERMISSÕES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Sem servidor do captions_: sem contas, sem métricas, sem rastreamento.
+• As transcrições ficam no seu navegador (IndexedDB). Desinstalar a extensão apaga tudo.
+• Uma transcrição só é enviada ao provedor de IA quando você pede um resumo ou conversa sobre ela, ou quando ativa os resumos automáticos. Com o Ollama, ela fica no seu computador.
+• Suas chaves de IA e o login do Drive ficam salvos no perfil local do navegador. Use o captions_ num computador e perfil de confiança.
+• Siga as regras da sua organização e as leis locais sobre transcrever conversas, e avise os participantes quando for o caso.
+
+Por que cada permissão é necessária:
+• Acesso às páginas do Meet e do Teams: para ler as legendas e mostrar o painel de transcrição. Não roda em nenhum outro site.
+• Armazenamento: para salvar as suas configurações e transcrições no navegador.
+• Downloads: para salvar os arquivos que você exporta.
+• Identidade e www.googleapis.com: para entrar na conta Google e enviar ao seu Drive, só se você conectar.
+• Acesso opcional a outros sites: pedido só quando você configura um servidor de IA próprio, como o Ollama ou um endpoint compatível com OpenAI.
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+LINKS E SUPORTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Site: https://anace.dev/projects/captions/
+• Código-fonte: https://github.com/anace-dev/captions
+• Reportar um problema ou sugerir uma melhoria: https://github.com/anace-dev/captions/issues
+• Novidades de cada versão: https://github.com/anace-dev/captions/releases
+• Outras ferramentas da anace.dev: https://anace.dev
+
+
+O captions_ é um projeto independente da anace.dev e não é afiliado, endossado nem patrocinado pelo Google, Microsoft, OpenAI, Anthropic ou Ollama. Os nomes de produtos são marcas dos seus respectivos donos.

@@ -1,18 +1,18 @@
 {
   "extName": {
-    "message": "Captions by anace.dev — Meeting Transcription",
+    "message": "captions_ AI Meeting Notes for Meet & Teams",
     "description": "Extension name (Chrome Web Store + chrome://extensions). Max 75 chars."
   },
   "extShortName": {
-    "message": "Captions",
+    "message": "captions_",
     "description": "Short name. Max 12 chars."
   },
   "extDescription": {
-    "message": "Transcribe Google Meet & Teams from captions, no bot in the call. Summaries, decisions and action items with your own AI.",
+    "message": "Your AI, your meeting notes. Transcribe Meet & Teams with no bot, then get summaries and action items from OpenAI, Claude or Gemini.",
     "description": "Manifest description. Max 132 chars."
   },
   "actionTitle": {
-    "message": "Captions by anace.dev",
+    "message": "captions_ AI Meeting Notes",
     "description": "Toolbar button tooltip."
   }
 }
